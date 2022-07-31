@@ -15,5 +15,6 @@
 
 
 ### ECS
-Lists of behaviors, components, and entities and their metadata
+Stores lists of behaviors, components, and entities, with metadata for each.
+
 Boilerplate setup + helper functions
