@@ -1,5 +1,5 @@
 # Key Terms
-**Behavior**: Classes that support gameplay. Defines and holds gameplay data, then acts on that data via functions.
+**Behavior**: A class that supports gameplay. Defines and holds gameplay data, then acts on that data via functions. Inherits from the Behavior interface.
 
 
 **Component**: An "instance" of a behavior, stored as a single element in a behavior's data pool.
