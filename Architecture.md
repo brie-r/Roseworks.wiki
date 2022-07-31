@@ -9,7 +9,7 @@
 
 # Classes
 ## Behavior
-
+An interface inherited by all behaviors. Includes a list of dependencies for the behavior, and Init and Tick functions, among other things.
 
 ## ECS
 A static class that contains critical metadata and functions.
