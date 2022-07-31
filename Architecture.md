@@ -15,8 +15,15 @@
 A static class that contains critical metadata and functions.
 
 For behaviors
-+ Instantiates behaviors and their dependencies. Stores references to behaviors. Stores type metadata.
++ Instantiates behaviors and their dependencies.
++ Stores references to behaviors.
++ Stores type metadata.
 
-For components: Stores type and id metadata. calls Behavior.Init() to initialize components,
+For components
++ Initializes components by calling Behavior.Init().
++ Stores type metadata, component ID metadata, data ID metadata.
 
-Contains functions for behaviors, components, and entities. These functions range from setup to 
+For entities
++ Initializes entities with or without components.
++ Stores entity contents: a list of component ids.
++ Helper functions allow easy access to components in a specific entity.
