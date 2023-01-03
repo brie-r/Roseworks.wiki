@@ -1,6 +1,4 @@
-To do: hyperlinks
-
-"What is an ECS": Link to ECS explianer
+To do: hyperlinks, autodocs, update classes
 
 + Architecture
 + Usage
